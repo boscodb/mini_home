@@ -104,6 +104,7 @@
 
                   # Compilers, Runtimes
                   nodejs_26
+                  sbcl
                   gcc
                   rustToolchain
                   tree-sitter # nvim-treesitter grammar builds; must shadow the Windows npm shim on WSL PATH
