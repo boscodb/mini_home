@@ -94,9 +94,7 @@
 ;; BEGIN: Common Lisp
 (after! sly
   (setq sly-lisp-implementations
-        '((sbcl ("sbcl") :coding-system utf-8-unix)
-          (ccl  ("<path to ccl binary>"))
-          (ecl  ("<path to ecl binary>") :coding-system utf-8-unix))
+        '((sbcl ("sbcl") :coding-system utf-8-unix))
         sly-default-lisp 'sbcl))
 
 (after! flycheck
