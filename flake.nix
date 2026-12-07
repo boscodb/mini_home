@@ -22,6 +22,8 @@
     # Use Autolith's official flake because llm-agents.nix currently lags
     # behind upstream releases.
     autolith.url = "github:lambda-symbolics/autolith";
+
+    ec.url = "github:chojs23/ec";
   };
 
   outputs =
@@ -31,6 +33,7 @@
       fenix,
       llm-agents,
       autolith,
+      ec,
       ...
     }:
     let
@@ -111,6 +114,7 @@
 
                   # Git Tools
                   difftastic
+                  ec.packages.${system}.default
 
                   # Markdown
                   marksman # language server
