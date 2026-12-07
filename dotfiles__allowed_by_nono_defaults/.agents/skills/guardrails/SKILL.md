@@ -5,8 +5,5 @@ description: This skill provides you with the important Constraints and Permissi
 
 # TMPDIR (/tmp), NPM_CONFIG_CACHE (~/.npm)
 
-## These folders are constrained by sandbox policies. Use their workspace-local variants whenever possible. If you are still blocked then let me know so I can modify the sandbox policies suitably, for your work
+## These folders are constrained by sandbox policies. Use their project-local (or folder-local) variants whenever applicable. If you are still blocked then let me know so I can modify the sandbox policies suitably, for your work
 
-# Storage guardrail
-
-## Always seek explicit permission from the User before executing any *write* command that modifies the filesystem. *Read* commands may be executed freely
