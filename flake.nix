@@ -104,6 +104,7 @@
 
                   # TUI tools
                   lazygit
+                  (sc-im.override { xlsSupport = true; })
 
                   # Compilers, Runtimes
                   nodejs_26
