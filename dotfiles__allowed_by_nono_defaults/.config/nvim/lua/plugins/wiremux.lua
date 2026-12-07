@@ -154,11 +154,11 @@ return {
           -- ":coders.5",
 
           ":pi.3",
-          ":codex.3",
+          -- ":codex.3",
           ":claude.3",
-          ":autolith.3",
-          ":deepclause.3",
-          ":nodecode.3",
+          -- ":autolith.3",
+          -- ":deepclause.3",
+          -- ":nodecode.3",
           ":agy.3"
         })
       end,
@@ -175,11 +175,11 @@ return {
           -- ":coders.5",
 
           ":pi.3",
-          ":codex.3",
+          -- ":codex.3",
           ":claude.3",
-          ":autolith.3",
-          ":deepclause.3",
-          ":nodecode.3",
+          -- ":autolith.3",
+          -- ":deepclause.3",
+          -- ":nodecode.3",
           ":agy.3"
         })
       end,
