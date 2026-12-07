@@ -153,12 +153,13 @@ return {
           -- ":coders.3",
           -- ":coders.5",
 
-          ":pi.2",
-          ":codex.2",
-          ":claude.2",
-          ":autolith.2",
-          ":deepclause.2",
-          ":nodecode.2"
+          ":pi.3",
+          ":codex.3",
+          ":claude.3",
+          ":autolith.3",
+          ":deepclause.3",
+          ":nodecode.3",
+          ":agy.3"
         })
       end,
       desc = "Wiremux headless adopt coder panes",
@@ -173,12 +174,13 @@ return {
           -- ":coders.3",
           -- ":coders.5",
 
-          ":pi.2",
-          ":codex.2",
-          ":claude.2",
-          ":autolith.2",
-          ":deepclause.2",
-          ":nodecode.2"
+          ":pi.3",
+          ":codex.3",
+          ":claude.3",
+          ":autolith.3",
+          ":deepclause.3",
+          ":nodecode.3",
+          ":agy.3"
         })
       end,
       desc = "Wiremux headless unadopt coder panes",
