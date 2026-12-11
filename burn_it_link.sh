@@ -55,4 +55,5 @@ mkdir -p "$HOME/.pi/agent"
 mkdir -p "$HOME/.codex"
 
 # GNU stow ACTUAL
-stow --verbose --dir "$PWD" --target "$HOME" dotfiles__allowed_by_nono_defaults helpers dotfiles__restricted_by_nono_defaults
+# --simulate
+stow --restow --verbose --dir "$PWD" --target "$HOME" dotfiles__allowed_by_nono_defaults helpers dotfiles__restricted_by_nono_defaults
