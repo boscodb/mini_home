@@ -1,7 +1,6 @@
 ---
 name: bdd-factory
-description: This skill provides you with exact guidelines that you must follow when implementing UI Design or Code, based on a Behaviour Map provided by the User.
-May your code always be minimal, efficient and fit-for-purpose!
+description: This skill provides you with exact guidelines that you must follow when implementing UI Design or Code, based on a Behaviour Map provided by the User. May your code always be minimal, efficient and fit-for-purpose.
 ---
 
 # Description of the Behaviour Map, aka BMap.
