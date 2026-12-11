@@ -4,6 +4,7 @@ set -euo pipefail
 : "${AGENT_NAME:?set AGENT_NAME to rocky, pi, codex, claude, or agy}"
 
 project_name="mini_home"
+node_extra_ca_certs="/usr/local/share/ca-certificates/ZscalerRootCerts/ZscalerRootCerts/ZscalerRootCertificate-2048-SHA256.crt"
 case "$AGENT_NAME" in
 rocky) # Rocky is operated only in the jj default workspace.
   parent_workspace="."
@@ -64,6 +65,7 @@ AGENT_NAME__INVOCATION="nono run \
   --allow ${project_name__jj_workspaces__allow[0]} \
   --allow ${project_name__jj_workspaces__allow[1]} \
   -- env \
+  NODE_EXTRA_CA_CERTS=$node_extra_ca_certs \
   AGENT_BROWSER_SESSION=$AGENT_BROWSER_SESSION \
   AGENT_BROWSER_PIN_TAB=1 \
   AGENT_BROWSER_CDP=$AGENT_NAME__CDP_PORT \
@@ -73,6 +75,7 @@ AGENT_NAME__INVOCATION="nono run \
 printf 'Launch parameters:\n'
 printf '  project_name: %s\n' "$project_name"
 printf '  project_name__jj_workspaces__allow: %s %s\n' "${project_name__jj_workspaces__allow[@]}"
+printf '  node_extra_ca_certs: %s\n' "$node_extra_ca_certs"
 printf '  AGENT_NAME: %s\n' "$AGENT_NAME"
 printf '  AGENT_NAME__NONO_PROFILE: %s\n' "$AGENT_NAME__NONO_PROFILE"
 printf '  AGENT_NAME__CDP_PORT: %s\n' "$AGENT_NAME__CDP_PORT"

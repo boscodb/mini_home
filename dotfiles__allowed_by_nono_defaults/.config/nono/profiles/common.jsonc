@@ -20,6 +20,9 @@
       "$HOME/data/zr/workspaces/pi__spaces/pi",
       "$HOME/.config/gws"
     ],
+    "read_file": [
+      "/usr/local/share/ca-certificates/ZscalerRootCerts/ZscalerRootCerts/ZscalerRootCertificate-2048-SHA256.crt"
+    ],
     "write_file": [
       "$HOME/.config/gws/token_cache.json"
     ]
