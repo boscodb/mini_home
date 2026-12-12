@@ -8,6 +8,8 @@ nix run github:nix-community/home-manager -- switch --flake .#<homeConfiguration
 nix flake update llm-agents
 home-manager switch --flake .#<homeConfiguration>
 
+## ZScaler
+/usr/local/share/ca-certificates/ZscalerRootCerts/ZscalerRootCerts/ZscalerRootCertificate-2048-SHA256.crt
 
 # Direnv
 
