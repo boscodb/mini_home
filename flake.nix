@@ -19,10 +19,6 @@
     # following ours would rebuild every agent from source.
     llm-agents.url = "github:numtide/llm-agents.nix";
 
-    # Use Autolith's official flake because llm-agents.nix currently lags
-    # behind upstream releases.
-    autolith.url = "github:lambda-symbolics/autolith";
-
     ec.url = "github:chojs23/ec";
   };
 
@@ -32,7 +28,6 @@
       home-manager,
       fenix,
       llm-agents,
-      autolith,
       ec,
       ...
     }:
@@ -289,10 +284,6 @@
           system = "x86_64-linux";
           username = "lolya";
           homeDirectory = "/home/lolya";
-
-          extraPackages = pkgs: [
-            autolith.packages.${pkgs.stdenv.hostPlatform.system}.default
-          ];
         };
 
         "dblinux" = mkHome {
