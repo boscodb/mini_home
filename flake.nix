@@ -59,6 +59,7 @@
               pkg:
               builtins.elem (nixpkgs.lib.getName pkg) [
                 "google-chrome"
+                "antigravity-ide"
               ];
           };
 
@@ -128,6 +129,7 @@
                   # Editors
                   neovim
                   emacs
+                  antigravity-ide
 
                   # Fonts
                   nerd-fonts._0xproto
