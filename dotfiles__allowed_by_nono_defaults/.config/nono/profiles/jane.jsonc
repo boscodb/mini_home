@@ -1,0 +1,19 @@
+{
+  "extends": [
+    "bash"
+  ],
+  "meta": {
+    "name": "jane",
+    "version": "1.0.0",
+    "description": "Minimal sandboxed shell profile"
+  },
+  "groups": {
+    "include": [
+      "nix_runtime",
+      "unlink_protection"
+    ]
+  },
+  "workdir": {
+    "access": "readwrite"
+  }
+}
