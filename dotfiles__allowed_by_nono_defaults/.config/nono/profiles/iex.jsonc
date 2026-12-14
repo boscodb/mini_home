@@ -1,5 +1,5 @@
 {
-  "extends": "default",
+  // "extends": "default",
   "meta": {
     "name": "iex",
     "version": "1.0.0",

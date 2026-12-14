@@ -1,5 +1,5 @@
 {
-  "extends": "default",
+  // "extends": "default",
   "meta": {
     "name": "git-and-jj",
     "version": "1.0.0",

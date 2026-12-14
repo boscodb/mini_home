@@ -1,5 +1,5 @@
 {
-  "extends": "default",
+  // "extends": "default",
   "meta": {
     "name": "mini-home-explorer",
     "version": "1.0.0",

@@ -1,5 +1,5 @@
 {
-  "extends": "default",
+  // "extends": "default",
   "meta": {
     "name": "i3",
     "version": "1.0.0",
