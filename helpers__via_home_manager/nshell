@@ -1,0 +1,2 @@
+# nono shell --profile jane --extends pi-local
+nono shell --profile jane --allow-cwd
