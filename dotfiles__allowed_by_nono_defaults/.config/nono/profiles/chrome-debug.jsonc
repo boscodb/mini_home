@@ -1,5 +1,5 @@
 {
-  "extends": "default",
+  // "extends": "default",
   "meta": {
     "name": "chrome-debug",
     "version": "1.0.0",
@@ -7,8 +7,7 @@
     "author": "sage"
   },
   "groups": {
-    "include": [
-    ]
+    "include": []
   },
   "filesystem": {
     "allow": [
