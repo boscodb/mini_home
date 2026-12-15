@@ -22,7 +22,7 @@
 # # ~/.config/emacs/bin/doom doctor
 #
 # rm -f ~/.local/bin/sbcl
-# ln -sfn "$(realpath ./helpers/cl/roswell/sbcl)" ~/.local/bin/sbcl
+# ln -sfn "$(realpath ./helpers__via_stow/cl/roswell/sbcl)" ~/.local/bin/sbcl
 
 # # Clean up manually-managed symlinks.
 # # This was in use before using GNU stow.
@@ -40,7 +40,7 @@
 # done
 
 # # gnu stow simulATE
-# stow --simulate --verbose --dir "$PWD" --target "$HOME" dotfiles helpers
+# stow --simulate --verbose --dir "$PWD" --target "$HOME" dotfiles helpers__via_stow
 
 # Keep ~/.local/bin a REAL directory so stow cannot "fold" it into a single
 # symlink pointing back into this repo. Folding breaks `npm link`: npm writes
@@ -56,4 +56,4 @@ mkdir -p "$HOME/.codex"
 
 # GNU stow ACTUAL
 # --simulate
-stow --restow --verbose --dir "$PWD" --target "$HOME" dotfiles__allowed_by_nono_defaults helpers dotfiles__restricted_by_nono_defaults
+stow --restow --verbose --dir "$PWD" --target "$HOME" dotfiles__allowed_by_nono_defaults helpers__via_stow dotfiles__restricted_by_nono_defaults
