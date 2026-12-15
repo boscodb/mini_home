@@ -89,6 +89,11 @@
 
                   # CLI tools
                   nono
+                  (pkgs.writeShellApplication {
+                    name = "nshell";
+                    runtimeInputs = [ pkgs.nono ];
+                    text = builtins.readFile ./helpers__via_home_manager/nshell;
+                  })
                   fd
                   fzf
                   ripgrep
