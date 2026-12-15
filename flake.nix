@@ -90,9 +90,9 @@
                   # CLI tools
                   nono
                   (pkgs.writeShellApplication {
-                    name = "nshell";
+                    name = "nsh";
                     runtimeInputs = [ pkgs.nono ];
-                    text = builtins.readFile ./helpers__via_home_manager/nshell;
+                    text = builtins.readFile ./helpers__via_home_manager/nsh;
                   })
                   fd
                   fzf
