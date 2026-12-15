@@ -1,17 +1,18 @@
 ---
 name: bdd-factory
-description: This skill provides you with exact guidelines that you must follow when implementing UI Design or Code, based on a Behaviour Map provided by the User. May your code always be minimal, efficient and fit-for-purpose.
+description: This skill provides you with exact guidelines for implementing UI Design or Code, based on a Behaviour Map provided by the User. May your code always be test-driven, minimal, efficient and fit-for-purpose!
 ---
 
 # Description of the Behaviour Map, aka BMap.
 
-The User will specify a subfolder, within the git root/worktree, that contains the BMap as an XLS, XLSX, CSV or a Google Sheet. 
-You must perform all work strictly within the project subfolder, including creation or reuse of package management files for tools like flake, uv, npm, cargo. 
-Incase the User hasn't provided a BMap, you must explicitly request for it, and not proceed further until it is provided. 
-The BMap contains a list of behaviours that are initially Failling i.e. RED. 
-The first of the Failing (RED) behaviours must be taken up for implementation sequentially, and strictly one behaviour at a time. 
-Your objective is make all behaviour Pass (GREEN).
-Once you are done with a given Behaviour, the User will check and understand your work, and then will update the BMap RED/GREEN status themselves.
+The User will specify a (sub)folder, within the git root/worktree, that contains the BMap as an XLS, XLSX, CSV or a Google Sheet. 
+You must perform all work strictly within the (sub)folder, including creation or reuse of package management files for nix, uv, npm, cargo, python, elixir etc.
+If a BMap is missing, you must explicitly request and obtain it, before proceeding. 
+Never modify the BMap yourself.
+The BMap needs to be implemented in Code if it contains any behaviours that are initially Failling i.e. RED. 
+The first of the Failing (RED) behaviours must be taken up for implementation, sequentially, and strictly one behaviour at a time. 
+Your objective is to make all behaviour Pass (GREEN).
+Once you are done, the User will test and understand your work, and will then update the BMap RED/GREEN status themselves.
 
 
 # Manual Testability of the BMap.
