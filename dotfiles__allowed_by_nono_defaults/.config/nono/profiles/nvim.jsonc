@@ -6,10 +6,13 @@
     "description": "Read-only access to Neovim config; no CWD grant"
   },
   "filesystem": {
-    "read": [
-      "$XDG_CONFIG_HOME/nvim",
+    "allow": [
+      "~/.local/state/nvim",
+      "~/.cache/nvim",
       "~/.local/share/nvim"
-      // "~/.local/share/nvim/python_venv_for_nvim"
+    ],
+    "read": [
+      "$XDG_CONFIG_HOME/nvim"
     ]
   }
 }
