@@ -6,11 +6,13 @@ description: This skill provides you with exact guidelines that you must follow 
 # Description of the Behaviour Map, aka BMap.
 
 The User will specify a subfolder, within the git root/worktree, that contains the BMap as an XLS, XLSX, CSV or a Google Sheet. 
-You must perform all work strictly within the project subfolder, including creation or reuse of package management files for tools like flake, uv, npm, cargo. In this context, correct usage of direnv is important, so please do it with extra care.
+You must perform all work strictly within the project subfolder, including creation or reuse of package management files for tools like flake, uv, npm, cargo. 
 Incase the User hasn't provided a BMap, you must explicitly request for it, and not proceed further until it is provided. 
 The BMap contains a list of behaviours that are initially Failling i.e. RED. 
 The first of the Failing (RED) behaviours must be taken up for implementation sequentially, and strictly one behaviour at a time. 
 Your objective is make all behaviour Pass (GREEN).
+Once you are done with a given Behaviour, the User will check and understand your work, and then will update the BMap RED/GREEN status themselves.
+
 
 # Manual Testability of the BMap.
 
@@ -52,7 +54,12 @@ Your objective is make all behaviour Pass (GREEN).
 7. Column G: Status 
   7.1 Fail is RED, Pass is GREEN 
 
+
 # TDD for the BMap implementation.
-Each Failing (RED) behaviour must be first implementd as Failing (RED) Test. Then the behaviour must be implemented such that the test Passes (GREEN), thus delivering the desired behaviour.
+1. Each Failing (RED) behaviour must be first implementd as Failing (RED) Test. 
+2. Then the behaviour must be implemented such that the test Passes (GREEN), thus delivering the desired behaviour.
+
+These 2 work items must appear as 2 separate git/jujutsu commits.
+
 All prior Passing (GREEN) tests must continue to remain GREEN, thus proving that all prior behaviours remain unaffected.
 Please refer the `tdd-and-automated-test` skill for further details.

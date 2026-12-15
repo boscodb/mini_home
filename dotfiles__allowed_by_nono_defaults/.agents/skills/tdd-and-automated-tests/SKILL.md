@@ -12,7 +12,8 @@ The Test Data is the sole place where the INPUT and the EXPECTED_OUTPUT must be 
 The Test Function defines the SUT and feeds the paramterized INPUT to it, thus producing an ACTUAL_OUTPUT. This ACTUAL_OUTPUT is then compared with the EXPECTED_OUTPUT to produce the final Test Result.
 
 # Example of a `correctly-formatted` Test for 'adding 2 numbers'.
-``` pseudocode
+
+## Pseudocode
 import add_2_numbers
 
 test_data = [
@@ -31,17 +32,9 @@ test_func(INPUT__num1, INPUT__num2, EXPECTED_OUTPUT) {
 
   assert(EXPECTED_OUTPUT, ACTUAL)
 }
-```
-```
 
-``` Test Result
-```
+## Test Result
 2/3 Tests passed
 
 test_id 3 failed; EXPECTED_OUTPUT 3, Received 2
-```
-```
-```
-```
-```
 
