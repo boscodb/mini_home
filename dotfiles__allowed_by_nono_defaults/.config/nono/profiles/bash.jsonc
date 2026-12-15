@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "name": "bash",
+    "version": "1.0.0",
+    "description": "Allow trusted Bash startup files"
+  },
+  "filesystem": {
+    "read_file": [
+      "/etc/bash.bashrc",
+      "$HOME/.bashrc"
+    ],
+    "bypass_protection": [
+      "$HOME/.bashrc"
+    ]
+  }
+}
