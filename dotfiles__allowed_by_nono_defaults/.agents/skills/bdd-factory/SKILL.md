@@ -19,9 +19,10 @@ Once you are done, the User will test and understand your work, and will then up
 
 ## BMap Rows
 
-1. Each behaviour is expected to be tested/verified via GUI or Web Browser by the User who is a layperson and not a coder. 
-2. CLI too is a valid Test/Verification Interface provided you clearly convey the `command` and its `arguments` to the User. 
-3. The User testability of the behaviours must not need the User to have any programming knowledge of testing frameworks.
+1. Each behaviour is expected to be tested/verified via GUI, CLI or Web Browser by the User who is a layperson and not a coder. 
+2. The User testability of the behaviours must not need the User to have any programming knowledge of testing frameworks.
+3. You must clearly convey to the User the steps to test your work.
+
 
 
 ## BMap Columns
