@@ -51,8 +51,12 @@ mkdir -p "$HOME/.local/bin"
 # Same for ~/.pi/agent
 mkdir -p "$HOME/.pi/agent"
 
-# same for ~/.codex
+# Same for ~/.codex
 mkdir -p "$HOME/.codex"
+
+# Keep ~/.claude/skills real so Claude-specific skills can coexist with
+# per-skill links to the shared ~/.agents/skills directory.
+mkdir -p "$HOME/.claude/skills"
 
 # GNU stow ACTUAL
 # --simulate
