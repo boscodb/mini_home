@@ -13,6 +13,14 @@
       "unlink_protection"
     ]
   },
+  "filesystem": {
+    "read_file": [
+      "$HOME/data/zr/workspaces/mini_home__spaces/mini_home/dotfiles__restricted_by_nono_defaults/.npmrc"
+    ],
+    "bypass_protection": [
+      "$HOME/data/zr/workspaces/mini_home__spaces/mini_home/dotfiles__restricted_by_nono_defaults/.npmrc"
+    ]
+  },
   "workdir": {
     "access": "readwrite"
   }
