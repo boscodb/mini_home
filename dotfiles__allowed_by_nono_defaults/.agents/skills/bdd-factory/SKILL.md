@@ -34,7 +34,7 @@ Once you are done, the User will test and understand your work, and will then up
   2.1 Unique ID.
 
 3. Column C: Given
-  3.1 This must contain only BIDs; no freeform natural language is expected/allowed.
+  3.1 This must contain only BIDs from any prior prequisite behaviours; no freeform natural language is expected/allowed.
   3.2 It is expected that these Given BIDs be GREEN before a BID is taken up for implementation.
 
 4. Column D: When__INPUT
@@ -61,7 +61,10 @@ Once you are done, the User will test and understand your work, and will then up
 1. Each Failing (RED) behaviour must be first implementd as Failing (RED) Test. 
 2. Then the behaviour must be implemented such that the test Passes (GREEN), thus delivering the desired behaviour.
 
-These 2 work items must appear as 2 separate git/jujutsu commits.
+The above 2 work items must appear as 3 separate jujutsu commits.
+First, the Test Commit's description must begin with `BID_<BID> RED: `.
+Second, the Code Commit's description must begin with `BID_<BID> GREEN: `.
+Third, the Testing Instructions for the layperson; mentioned in the README.md. This commit description must be `BID_<BID> GO.`. The Readme.MD must contain the absolute minimum instructions needed to test each GREEN Behaviour.
 
 All prior Passing (GREEN) tests must continue to remain GREEN, thus proving that all prior behaviours remain unaffected.
 Please refer the `tdd-and-automated-test` skill for further details.
