@@ -53,3 +53,10 @@
 ;; (unpin! t)
 
 (package! xclip)
+
+;; https://github.com/yibie/exc.el
+(package! ecss :recipe (:host github :repo "emacs-taf/ecss"))
+(package! ebox :recipe (:host github :repo "emacs-taf/ebox"))
+(package! etaf :recipe (:host github :repo "emacs-taf/etaf"))
+(package! exc :recipe (:host github :repo "yibie/exc.el"
+                       :files (:defaults "plugins/*")))

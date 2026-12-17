@@ -100,3 +100,9 @@
 (after! flycheck
   (setq flycheck-global-modes '(not lisp-mode)))
 ;; END: Common Lisp
+
+
+;; https://github.com/yibie/exc.el
+(use-package! exc
+  :config
+  (require 'exc-xlsx))  ; optional
