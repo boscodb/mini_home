@@ -5,7 +5,7 @@ description: This skill provides you with exact guidelines for implementing UI D
 
 # Description of the Behaviour Map, aka BMap.
 
-The User will specify a (sub)folder, within the git root/worktree, that contains the BMap as an XLS, XLSX, CSV or a Google Sheet. 
+The User will specify a (sub)folder, within the git root/worktree, that contains the BMap as an Markdown, Org, XLS, XLSX, CSV or a Google Sheet. If there are multiple BMaps, then ask for further clarity from the User. 
 You must perform all work strictly within the (sub)folder, including creation or reuse of package management files for nix, uv, npm, cargo, python, elixir etc.
 If a BMap is missing, you must explicitly request and obtain it, before proceeding. 
 Never modify the BMap yourself.
