@@ -5,24 +5,17 @@ description: This skill provides you with exact guidelines for implementing UI D
 
 # Description of the Behaviour Map, aka BMap.
 
-The User will specify a (sub)folder, within the git root/worktree, that contains the BMap as an Markdown, Org, XLS, XLSX, CSV or a Google Sheet. If there are multiple BMaps, then ask for further clarity from the User. 
-You must perform all work strictly within the (sub)folder, including creation or reuse of package management files for nix, uv, npm, cargo, python, elixir etc.
-If a BMap is missing, you must explicitly request and obtain it, before proceeding. 
-Never modify the BMap yourself.
-The BMap needs to be implemented in Code if it contains any behaviours that are initially Failling i.e. RED. 
-The first of the Failing (RED) behaviours must be taken up for implementation, sequentially, and strictly one behaviour at a time. 
+The User will specify a (sub)folder, and all your operations must remain strictly inside that (sub)folder. This also applies to creation or reuse of package management files for nix, uv, npm, cargo, python, elixir etc.
+IMPORTANTLY, the (sub)folder contains the BMap as Markdown, Org, XLS, XLSX, CSV or Google Sheet.
+If there are multiple BMaps, then ask for further clarity from the User.
+If a BMap is missing, then explicitly obtain it from the User, before proceeding.
+Take up the first of the Failing (RED) behaviours for implementation in Code, sequentially, and strictly one behaviour at a time.
 Your objective is to make all behaviour Pass (GREEN).
 Once you are done, the User will test and understand your work, and will then update the BMap RED/GREEN status themselves.
+Never modify the BMap yourself.
 
 
 # Manual Testability of the BMap.
-
-## BMap Rows
-
-1. Each behaviour is expected to be tested/verified via GUI, CLI or Web Browser by the User who is a layperson and not a coder. 
-2. The User testability of the behaviours must not need the User to have any programming knowledge of testing frameworks.
-3. You must clearly convey to the User the steps to test your work.
-
 
 
 ## BMap Columns
@@ -58,13 +51,10 @@ Once you are done, the User will test and understand your work, and will then up
 
 
 # TDD for the BMap implementation.
-1. Each Failing (RED) behaviour must be first implementd as Failing (RED) Test. 
-2. Then the behaviour must be implemented such that the test Passes (GREEN), thus delivering the desired behaviour.
 
-The above 2 work items must appear as 3 separate jujutsu commits.
-First, the Test Commit's description must begin with `BID_<BID> RED: `.
-Second, the Code Commit's description must begin with `BID_<BID> GREEN: `.
-Third, the Testing Instructions for the layperson; mentioned in the README.md. This commit description must be `BID_<BID> GO.`. The Readme.MD must contain the absolute minimum instructions needed to test each GREEN Behaviour.
+1. Each Failing (RED) behaviour must be first implementd as Failing (RED) Test. jj commit description must begin with `BID_<BID> RED`.
+2. Then the behaviour must be implemented such that the test Passes (GREEN), thus delivering the desired behaviour. jj commit description must begin with `BID_<BID> GREEN`.
+3. The succinct layperson instructions to execute the Behaviour and its Test must be mentioned under Manual and AutoQC respectively in the README.md. jj commit description must begin with `BID_<BID> GO`.
 
 All prior Passing (GREEN) tests must continue to remain GREEN, thus proving that all prior behaviours remain unaffected.
 Please refer the `tdd-and-automated-test` skill for further details.
