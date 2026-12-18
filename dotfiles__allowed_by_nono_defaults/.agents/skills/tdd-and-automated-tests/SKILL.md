@@ -38,3 +38,6 @@ test_func(INPUT__num1, INPUT__num2, EXPECTED_OUTPUT) {
 
 test_id 3 failed; EXPECTED_OUTPUT 3, Received 2
 
+# Actual Testing Framework to be used based on the language / stack of the SUT.
+
+1. For bash shell scripts, use bats-core (https://github.com/bats-core/bats-core)
