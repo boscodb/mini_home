@@ -97,6 +97,7 @@
                   fd
                   fzf
                   ripgrep
+                  bats
                   jujutsu
                   gh
                   glab
