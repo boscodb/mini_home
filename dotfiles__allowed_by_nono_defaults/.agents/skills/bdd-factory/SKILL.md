@@ -52,9 +52,8 @@ Never modify the BMap yourself.
 
 # TDD for the BMap implementation.
 
-1. Each Failing (RED) behaviour must be first implementd as Failing (RED) Test. jj commit description must begin with `BID_<BID> RED`.
-2. Then the behaviour must be implemented such that the test Passes (GREEN), thus delivering the desired behaviour. jj commit description must begin with `BID_<BID> GREEN`.
-3. The succinct layperson instructions to execute the Behaviour and its Test must be mentioned under Manual and AutoQC respectively in the README.md. jj commit description must begin with `BID_<BID> GO`.
+1. Each Failing (RED) behaviour must be first implementd as Failing (RED) Test. jj commit description must begin with `BID_<BID> RED`. This commit also contains the initial Failing BMap.
+2. Then the behaviour must be implemented such that the test Passes (GREEN), thus delivering the desired behaviour. jj commit description must begin with `BID_<BID> GREEN`. This commit aslo containts the final Passing BMap.
 
 All prior Passing (GREEN) tests must continue to remain GREEN, thus proving that all prior behaviours remain unaffected.
 Please refer the `tdd-and-automated-test` skill for further details.
