@@ -293,6 +293,7 @@
           extraPackages =
             pkgs: with pkgs; [
               beamPackages.elixir
+              livebook
             ];
         };
 
