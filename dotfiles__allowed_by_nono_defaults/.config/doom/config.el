@@ -101,6 +101,17 @@
   (setq flycheck-global-modes '(not lisp-mode)))
 ;; END: Common Lisp
 
+;; https://github.com/J3RN/inf-elixir
+(map! :after elixir-mode
+      :localleader
+      :map elixir-mode-map
+      :prefix ("i" . "inf-elixir")
+      "i" #'inf-elixir
+      "p" #'inf-elixir-project
+      "l" #'inf-elixir-send-line
+      "r" #'inf-elixir-send-region
+      "b" #'inf-elixir-send-buffer
+      "R" #'inf-elixir-reload-module)
 
 ;; https://github.com/yibie/exc.el
 (use-package! exc

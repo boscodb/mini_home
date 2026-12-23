@@ -54,6 +54,9 @@
 
 (package! xclip)
 
+;; https://github.com/J3RN/inf-elixir
+(package! inf-elixir)
+
 ;; https://github.com/yibie/exc.el
 (package! ecss :recipe (:host github :repo "emacs-taf/ecss"))
 (package! ebox :recipe (:host github :repo "emacs-taf/ebox"))
